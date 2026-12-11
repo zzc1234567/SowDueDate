@@ -13,6 +13,7 @@ targets:
         PRODUCT_NAME: SowDueDate
         PRODUCT_BUNDLE_IDENTIFIER: com.example.sowduedate
         GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         INFOPLIST_KEY_CFBundleDisplayName: 母猪产期
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
         INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
