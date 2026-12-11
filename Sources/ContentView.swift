@@ -25,6 +25,20 @@ enum Gestation {
     }
 }
 
+// 页面底部署名
+struct Signature: ViewModifier {
+    func body(content: Content) -> some View {
+        content.safeAreaInset(edge: .bottom) {
+            Text("郑泽川私人专用")
+                .font(.footnote)
+                .foregroundColor(.secondary)
+                .frame(maxWidth: .infinity)
+                .padding(.vertical, 6)
+                .background(Color(.systemGroupedBackground))
+        }
+    }
+}
+
 struct ContentView: View {
     var body: some View {
         TabView {
@@ -78,6 +92,7 @@ struct HomeView: View {
                     }
                 }
             }
+            .modifier(Signature())
             .navigationTitle("母猪产期")
         }
         .navigationViewStyle(.stack)
@@ -101,6 +116,7 @@ struct QueryView: View {
                         .foregroundColor(.pink)
                 }
             }
+            .modifier(Signature())
             .navigationTitle("日期查询")
         }
         .navigationViewStyle(.stack)
